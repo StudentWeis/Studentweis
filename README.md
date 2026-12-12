@@ -19,6 +19,3 @@ I build tools I want in my daily workflow: CLIs, Neovim plugins, and native desk
 
 - **[render-markdown-mermaid.nvim](https://github.com/weihyo/render-markdown-mermaid.nvim)** — Neovim plugin that previews Mermaid diagrams as Unicode art in `render-markdown.nvim`.<br>
   配合 `render-markdown.nvim` 使用的 Neovim 插件，用 Unicode 字符直接预览 Mermaid 图表。
-
-`ropy`, `coord`, `situ`, and `mdref` are available via [weihyo/homebrew-tap](https://github.com/weihyo/homebrew-tap).<br>
-`ropy`、`coord`、`situ` 和 `mdref` 均可通过 [weihyo/homebrew-tap](https://github.com/weihyo/homebrew-tap) 安装。
