@@ -1,19 +1,24 @@
 # Hi, I’m weihyo 👋
 
-I build tools I want to use when I code: a way to see which files each coding agent is editing, or a Mermaid preview that lets me stay in Neovim. I like Rust, Zig, and TypeScript.<br>
-我喜欢把写代码时想用的功能做成工具，比如看清几个 Agent 各自在改哪些文件，或是不离开 Neovim 就能看 Mermaid 图。
+I build tools I want in my daily workflow: CLIs, Neovim plugins, and native desktop apps.<br>
+我喜欢把写代码和日常使用中想用的功能做成工具，主要是命令行工具、Neovim 插件和原生桌面应用。
 
-## Open-source projects / 开源项目
+## Projects / 项目
 
-- [coord](https://github.com/weihyo/coord) — Coordinate coding agents working in the same repo: assign paths and integrate changes from separate Git worktrees.<br>
-  多个 Agent 同时改一个仓库时，给每个 Agent 划定修改范围，再合并不同 Git worktree 中的改动。
-- [situ](https://github.com/weihyo/situ) — Declare the state you want for local files and external stores, then apply it.<br>
-  在配置里写明本地文件和外部存储应有的状态，让 situ 按配置同步。
-- [mdref](https://github.com/weihyo/mdref) — Find and update Markdown references when you move or rename a file.<br>
-  移动或重命名文件时，查找并更新指向它的 Markdown 引用。
-- [render-markdown-mermaid.nvim](https://github.com/weihyo/render-markdown-mermaid.nvim) — Preview Mermaid diagrams as Unicode text in Neovim with `render-markdown.nvim`.<br>
-  为 `render-markdown.nvim` 添加 Mermaid 预览，直接在 Neovim 中用 Unicode 字符显示图表。
-- [ropy](https://github.com/weihyo/ropy) — A lightweight, cross-platform clipboard manager built with Rust and GPUI.<br>
+- **[ropy](https://github.com/weihyo/ropy)** — Lightweight, cross-platform clipboard manager built with Rust and GPUI.<br>
   用 Rust 和 GPUI 编写的轻量跨平台剪贴板管理器。
-- [rex-opener](https://github.com/weihyo/rex-opener) — On macOS, `Cmd`-click a file link in Rex to open it in your preferred editor.<br>
-  在 macOS 的 Rex 终端里按住 `Cmd` 点击文件链接，即可用指定的编辑器打开文件。
+
+- **[coord](https://github.com/weihyo/coord)** — Coordinator for coding agents sharing a Git repo: claim paths, isolate worktrees, and integrate changes.<br>
+  同一 Git 仓库多 Agent 协作工具：划定路径范围、隔离 worktree 并合并改动。
+
+- **[situ](https://github.com/weihyo/situ)** — Declarative manager for dotfiles, native OS settings (`defaults`, `dconf`, Registry), and user services, with drift detection.<br>
+  声明式配置管理工具，同步配置文件、系统偏好设置与用户级服务，并检测本地漂移。
+
+- **[mdref](https://github.com/weihyo/mdref)** — CLI tool that finds and updates Markdown references when you move or rename files.<br>
+  移动或重命名文件时，查找并更新 Markdown 引用的命令行工具。
+
+- **[render-markdown-mermaid.nvim](https://github.com/weihyo/render-markdown-mermaid.nvim)** — Neovim plugin that previews Mermaid diagrams as Unicode art in `render-markdown.nvim`.<br>
+  配合 `render-markdown.nvim` 使用的 Neovim 插件，用 Unicode 字符直接预览 Mermaid 图表。
+
+`ropy`, `coord`, `situ`, and `mdref` are available via [weihyo/homebrew-tap](https://github.com/weihyo/homebrew-tap).<br>
+`ropy`、`coord`、`situ` 和 `mdref` 均可通过 [weihyo/homebrew-tap](https://github.com/weihyo/homebrew-tap) 安装。
